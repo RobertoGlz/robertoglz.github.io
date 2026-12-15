@@ -14,7 +14,7 @@ author_profile: true
 1.-   &nbsp; (2025) <span class="tag-new">[New]</span> <span class="paper-title"><a href="https://robertoglz.github.io/files/research/bbj_distributional_2025jul28.pdf">From Means-Tested to Universal Antipoverty Programs: Distributional Consequences and Effects on Dropout</a></span><br /> &nbsp; &nbsp; &nbsp; &nbsp; with <a class="coauthor" href="https://www.aguilaresteva.com">Arturo Aguilar</a>, Santiago Ochoa and Horacio Reyes
 
 ## Work in Progress
-<!--3.-   &nbsp; (2025) <span class="paper-title">Bad Outcomes with Good Mechanisms</span><br /> &nbsp; &nbsp; &nbsp; &nbsp; with Cem Kozano&#287;lu-->
+4.-   &nbsp; (2026) <span class="paper-title">Experiential learning in financial markets</span><br /> &nbsp; &nbsp; &nbsp; &nbsp; with <a class="coauthor" href="https://sites.google.com/stanford.edu/saumitra-jha/home">Saumitra Jha</a>
 
 3.-   &nbsp; (2026) <span class="paper-title">Affective Polarization as a Strategy</span><br />
 
